@@ -56,6 +56,8 @@ html, body {
   backdrop-filter: blur(14px);
   border: 1px solid rgba(20, 20, 20, 0.08);
   border-radius: 14px;
+  max-height: calc(100vh - 140px);
+  overflow-y: auto;
 }
 .schritt {
   margin: 0 0 10px;
@@ -132,7 +134,19 @@ html, body {
   border-radius: 999px;
 }
 .modi button.an { color: var(--tinte); background: rgba(20, 20, 20, 0.06); }
-.regler[hidden] { display: none; }
+.regler[hidden], .weiter[hidden] { display: none; }
+.weiter {
+  margin-top: 12px;
+  border: 0;
+  padding: 0 14px;
+  min-height: 44px;
+  border-radius: 999px;
+  background: var(--tinte);
+  color: var(--papier);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
 
 .hinweis {
   position: fixed;
@@ -146,7 +160,7 @@ html, body {
 
 @media (max-width: 640px) {
   .titel { top: 20px; left: 20px; }
-  .panel { right: 16px; bottom: 16px; padding: 12px; }
+  .panel { right: 16px; bottom: 16px; padding: 12px; max-height: 48vh; }
   .code { font-size: 11.5px; line-height: 1.6; }
   .code .mark { min-height: 40px; }
   .hinweis { display: none; }

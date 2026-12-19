@@ -1,0 +1,53 @@
+:root {
+  --papier: #f3f1ec;
+  --tinte: #141414;
+  --rot: #d6261f;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--papier); color: var(--tinte); font-family: "Geist", system-ui, sans-serif; }
+
+#scene { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+
+main { position: relative; z-index: 1; }
+
+.kapitel {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 8vw;
+  pointer-events: none;
+}
+.strecke { height: 180vh; }
+
+.nr {
+  font-family: "Geist Mono", monospace;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  opacity: 0.5;
+  margin-bottom: 14px;
+}
+h1, h2 {
+  margin: 0;
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-size: clamp(44px, 8vw, 120px);
+  line-height: 0.98;
+  max-width: 11ch;
+}
+em { font-style: italic; }
+
+.ende { align-items: flex-start; }
+.klein { font-size: 15px; line-height: 1.5; max-width: 34ch; margin: 0 0 20px; }
+.zurueck {
+  pointer-events: auto;
+  border: 0;
+  padding: 0 18px;
+  min-height: 44px;
+  border-radius: 999px;
+  background: var(--tinte);
+  color: var(--papier);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}

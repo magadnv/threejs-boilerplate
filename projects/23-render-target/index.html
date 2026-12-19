@@ -33,13 +33,15 @@
     </nav>
 
     <aside class="panel">
-      <p class="schritt">Klick auf die rote Zeile.</p>
+      <p class="schritt" id="schritt"></p>
       <pre class="code"><code id="code"></code></pre>
 
       <label class="regler" id="regler">
         <span>new WebGLRenderTarget(<b id="aufl">512</b>, <b id="aufl2">512</b>)</span>
         <input id="groesse" type="range" min="4" max="10" step="1" value="9" />
       </label>
+
+      <button id="zurScroll" class="weiter" hidden>Als Scroll-Seite ansehen</button>
 
       <ol id="ahas" class="ahas"></ol>
     </aside>

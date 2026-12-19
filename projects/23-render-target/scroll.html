@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three.js · Render Target · Scroll</title>
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="scroll.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.185.1/examples/jsm/",
+          "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.15.0/index.js",
+          "gsap/ScrollTrigger": "https://cdn.jsdelivr.net/npm/gsap@3.15.0/ScrollTrigger.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <main>
+      <section class="kapitel" id="k1">
+        <span class="nr">N° 23 · Scroll</span>
+        <h1>Hier ist alles <em>hell.</em></h1>
+      </section>
+
+      <section class="kapitel" id="k2">
+        <h2>Bis etwas <em>hereinläuft.</em></h2>
+      </section>
+
+      <section class="strecke" id="welle"></section>
+
+      <section class="kapitel" id="k3">
+        <h2>Dahinter ist <em>Wasser.</em></h2>
+      </section>
+
+      <section class="kapitel ende" id="k4">
+        <p class="klein">Zwei Welten, zwei Render Targets, ein Shader.<br />Der Scroll schiebt nur eine Zahl von 0 nach 1.</p>
+        <button id="zurueck" class="zurueck">Zurück zur Studie</button>
+      </section>
+    </main>
+
+    <script type="module" src="scroll.js"></script>
+  </body>
+</html>

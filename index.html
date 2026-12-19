@@ -213,7 +213,7 @@
           <a href="projects/23-render-target/">
             <span class="project-number">23</span>
             <span class="project-title">Render Target</span>
-            <span class="project-desc">Eine Welt in der Welt, drei Modi: Würfel (Welt B per WebGLRenderTarget als map, Zeile auskommentieren friert ein, Auflösung 16–1024) · Portal (Fläche liest rtB über gl_FragCoord, portalKamera.copy(kamera) macht aus dem Plakat ein Fenster) · Übergang (rtA + rtB jedes Bild, Shader mischt per Rausch-Maske ab dem Tippen, Tinte statt Kreis-Wipe); Ahas sammeln sich im Panel</span>
+            <span class="project-desc">Eine Welt in der Welt, alles mit Render Targets: Würfel (Welt B als map; zweite Zeile lässt ihn sich selbst rendern: ein Target = Feedback-Loop-Fehler, zwei = Ping-Pong-Tunnel) · Portal (gl_FragCoord-Fenster, Tippen fliegt hindurch und tauscht hier/dort, Chromkugel spiegelt B per CubeCamera) · Übergang (Rausch-Maske ab dem Tippen, RGB-Brechung an der Kante) · Scroll-Seite (GSAP ScrollTrigger schiebt uFortschritt, Wasser steigt von unten); Welten als Modul welten.js</span>
           </a>
         </li>
         <!-- Neues Projekt? Hier einen weiteren <li class="project-card"> ergänzen. -->
