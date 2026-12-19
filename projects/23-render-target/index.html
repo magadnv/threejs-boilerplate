@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three.js · Render Target</title>
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.185.1/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <header class="titel">
+      <span class="nr">N° 23</span>
+      <h1>Eine Welt <em>in</em> der Welt.</h1>
+    </header>
+
+    <aside class="panel">
+      <p class="schritt">Klick auf die rote Zeile. Zieh am Regler.</p>
+      <pre class="code"><code><span id="zeile" class="z mark">renderer.setRenderTarget(rt);</span><span class="z">renderer.render(innen, innenKamera);</span><span class="z">renderer.setRenderTarget(null);</span><span class="z">renderer.render(aussen, kamera);</span></code></pre>
+
+      <label class="regler">
+        <span>new WebGLRenderTarget(<b id="aufl">512</b>, <b id="aufl2">512</b>)</span>
+        <input id="groesse" type="range" min="4" max="10" step="1" value="9" />
+      </label>
+
+      <ol id="ahas" class="ahas"></ol>
+    </aside>
+
+    <p class="hinweis">Ziehen zum Drehen</p>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>

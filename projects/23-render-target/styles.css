@@ -1,0 +1,132 @@
+:root {
+  --papier: #f3f1ec;
+  --tinte: #141414;
+  --rot: #d6261f;
+  --leise: rgba(20, 20, 20, 0.45);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--papier);
+  color: var(--tinte);
+  font-family: "Geist", system-ui, sans-serif;
+}
+
+#scene {
+  position: fixed;
+  inset: 0;
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: grab;
+}
+#scene:active { cursor: grabbing; }
+
+.titel {
+  position: fixed;
+  top: 28px;
+  left: 32px;
+  pointer-events: none;
+}
+.titel .nr {
+  font-family: "Geist Mono", monospace;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--leise);
+}
+.titel h1 {
+  margin: 6px 0 0;
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-size: clamp(32px, 4.4vw, 60px);
+  line-height: 1;
+}
+
+.panel {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  width: min(380px, calc(100vw - 32px));
+  padding: 18px 18px 14px;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(20, 20, 20, 0.08);
+  border-radius: 14px;
+}
+.schritt {
+  margin: 0 0 10px;
+  font-size: 12px;
+  color: var(--leise);
+}
+.code {
+  margin: 0;
+  font-family: "Geist Mono", monospace;
+  font-size: 12.5px;
+  line-height: 1.75;
+  white-space: pre-wrap;
+}
+.code .z { display: block; padding: 0 8px; border-radius: 6px; }
+.code b { font-weight: 400; color: var(--rot); }
+.code .mark {
+  cursor: pointer;
+  color: var(--rot);
+  background: rgba(214, 38, 31, 0.08);
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+.code .mark.aus { color: var(--leise); background: rgba(20, 20, 20, 0.05); }
+
+.regler {
+  display: block;
+  margin-top: 14px;
+  font-family: "Geist Mono", monospace;
+  font-size: 12px;
+}
+.regler b { font-weight: 400; color: var(--rot); }
+.regler input { width: 100%; margin-top: 8px; accent-color: var(--rot); height: 28px; }
+
+.ahas {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.ahas li {
+  padding: 10px 0 0;
+  margin-top: 10px;
+  border-top: 1px solid rgba(20, 20, 20, 0.08);
+  animation: rein 0.5s ease both;
+}
+.ahas li::before {
+  content: "Aha";
+  display: block;
+  font-family: "Instrument Serif", serif;
+  font-style: italic;
+  font-size: 16px;
+  color: var(--rot);
+}
+@keyframes rein { from { opacity: 0; transform: translateY(6px); } }
+
+.hinweis {
+  position: fixed;
+  left: 32px;
+  bottom: 24px;
+  margin: 0;
+  font-size: 12px;
+  color: var(--leise);
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .titel { top: 20px; left: 20px; }
+  .panel { right: 16px; bottom: 16px; padding: 12px; }
+  .code { font-size: 11.5px; line-height: 1.6; }
+  .code .mark { min-height: 40px; }
+  .hinweis { display: none; }
+}
