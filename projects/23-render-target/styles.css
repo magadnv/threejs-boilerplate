@@ -50,7 +50,7 @@ html, body {
   position: fixed;
   right: 28px;
   bottom: 28px;
-  width: min(380px, calc(100vw - 32px));
+  width: min(430px, calc(100vw - 32px));
   padding: 18px 18px 14px;
   background: rgba(255, 255, 255, 0.78);
   backdrop-filter: blur(14px);
@@ -113,6 +113,27 @@ html, body {
 }
 @keyframes rein { from { opacity: 0; transform: translateY(6px); } }
 
+.modi {
+  position: fixed;
+  top: 32px;
+  right: 32px;
+  display: flex;
+  gap: 4px;
+}
+.modi button {
+  border: 0;
+  background: none;
+  padding: 10px 12px;
+  min-height: 44px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--leise);
+  cursor: pointer;
+  border-radius: 999px;
+}
+.modi button.an { color: var(--tinte); background: rgba(20, 20, 20, 0.06); }
+.regler[hidden] { display: none; }
+
 .hinweis {
   position: fixed;
   left: 32px;
@@ -129,4 +150,6 @@ html, body {
   .code { font-size: 11.5px; line-height: 1.6; }
   .code .mark { min-height: 40px; }
   .hinweis { display: none; }
+  .modi { top: auto; right: auto; left: 12px; top: 92px; }
+  .modi button { font-size: 13px; padding: 8px 10px; }
 }

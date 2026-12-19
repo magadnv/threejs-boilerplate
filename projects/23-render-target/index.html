@@ -26,11 +26,17 @@
       <h1>Eine Welt <em>in</em> der Welt.</h1>
     </header>
 
-    <aside class="panel">
-      <p class="schritt">Klick auf die rote Zeile. Zieh am Regler.</p>
-      <pre class="code"><code><span id="zeile" class="z mark">renderer.setRenderTarget(rt);</span><span class="z">renderer.render(innen, innenKamera);</span><span class="z">renderer.setRenderTarget(null);</span><span class="z">renderer.render(aussen, kamera);</span></code></pre>
+    <nav class="modi">
+      <button data-modus="wuerfel" class="an">Würfel</button>
+      <button data-modus="portal">Portal</button>
+      <button data-modus="uebergang">Übergang</button>
+    </nav>
 
-      <label class="regler">
+    <aside class="panel">
+      <p class="schritt">Klick auf die rote Zeile.</p>
+      <pre class="code"><code id="code"></code></pre>
+
+      <label class="regler" id="regler">
         <span>new WebGLRenderTarget(<b id="aufl">512</b>, <b id="aufl2">512</b>)</span>
         <input id="groesse" type="range" min="4" max="10" step="1" value="9" />
       </label>
@@ -38,7 +44,7 @@
       <ol id="ahas" class="ahas"></ol>
     </aside>
 
-    <p class="hinweis">Ziehen zum Drehen</p>
+    <p class="hinweis" id="hinweis">Ziehen zum Drehen</p>
 
     <script type="module" src="script.js"></script>
   </body>
